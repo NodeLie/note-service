@@ -1,0 +1,14 @@
+
+http_server:
+  host: 0.0.0.0
+  port: 8080
+db:
+  host: postgres
+  user: note-service
+  password: secret
+  name: note-service
+  ssl_mode: disable
+
+jwt:
+  secret: "note-service-secret-jwt"
+  ttl: "24h"
